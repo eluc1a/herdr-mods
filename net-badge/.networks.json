@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "terminal_opacity": 0.6,
+  "networks": [
+    {
+      "name": "herdr-mods",
+      "match": {
+        "repo": "herdr-mods"
+      },
+      "background": {
+        "color": "#271e31",
+        "image": "mods/net-badge/backgrounds/example-library.png",
+        "fit": "cover",
+        "image_opacity": 0.25
+      },
+      "badge": {
+        "size": 64,
+        "font": "",
+        "color": "",
+        "opacity": 1
+      }
+    }
+  ]
+}

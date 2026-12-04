@@ -1,0 +1,3479 @@
+{
+ "wide": [
+  {
+   "text": "4 working · 1 idle · 1 failed · 1 done",
+   "runs": [
+    {
+     "text": "4 working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 1 idle",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " · 1 failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " · 1 done",
+     "color": "#8bd6a8"
+    }
+   ]
+  },
+  {
+   "text": "○ main   opus 5.5                                       9:44",
+   "runs": [
+    {
+     "text": "○",
+     "color": "#9d97b8",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "main",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   opus 5.5                                    ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   9:44",
+     "color": "#9d97b8",
+     "inverse": true
+    }
+   ]
+  },
+  {
+   "text": "  └ idle · cache 60m left",
+   "runs": [
+    {
+     "text": "  └ idle · cache 60m left",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "runs": [
+    {
+     "text": " ",
+     "color": null
+    }
+   ]
+  },
+  {
+   "text": "Lane 8",
+   "runs": [
+    {
+     "text": "Lane 8",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╭─ idle ───────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "idle",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────────────────────────────────╮",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│ ○ wait for the owner                                1:10 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "○",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "wait for the owner",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "                             ",
+     "color": null
+    },
+    {
+     "text": "   1:10",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5      ▆                                      │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "▆                                     ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   └ idle · cache 1m left                                 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  └ idle · cache 1m left                                ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "Lane 7",
+   "runs": [
+    {
+     "text": "Lane 7",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╭─ done ───────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "done",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────────────────────────────────╮",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│ ✓ review the diff                                   0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✓",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "review the diff",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "                                ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5               ▆▆▆▆▆▆▆▆▆▆                    │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "         ▆▆▆▆▆▆▆▆▆▆                   ",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╭─ failed ─────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ─────────────────────────────────────────────────╮",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│ ✗ fix the flaky test                               error │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✗",
+     "color": "#ff8f9b",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "fix the flaky test",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "                             ",
+     "color": null
+    },
+    {
+     "text": "  error",
+     "color": "#ff8f9b",
+     "inverse": true
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5                            ▆▆▆▆▆▆▆          │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                      ▆▆▆▆▆▆▆         ",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "Lane 5",
+   "runs": [
+    {
+     "text": "Lane 5",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working · 2 agents inside ──────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 2 agents inside",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ──────────────────────────────╮",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.40 Beads graph uses ELK exactly like t…    0:31 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.40 Beads graph uses ELK exactly like t…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:31",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                                    ▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                            ▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Read the old BeadsBoard Svelte com… · 0:05 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ Bash: Read the old BeadsBoard Svelte com… · 0:05 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│                                                          │",
+   "runs": [
+    {
+     "text": "│                                                          │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   ├ ⠋ Lane 5: QuickJS timing method                 0:17 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  ├ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "Lane 5: QuickJS timing method",
+     "color": "#ffb055"
+    },
+    {
+     "text": "              ",
+     "color": null
+    },
+    {
+     "text": "   0:17",
+     "color": "#ffb055",
+     "inverse": true
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   haiku 5.5*                                  ▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                ▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   └ Bash: Find timing harness commands a… · 0:00 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   └ Bash: Find timing harness commands a… · 0:00 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ ⠋ ✉ Lane 5: gpui-kit bounds and zoom grep a…    0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "✉ ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "Lane 5: gpui-kit bounds and zoom grep a…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       haiku 5.5*                                    ▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                  ▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       └ Bash: Read scroll handle, size-chang… · 0:02 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      └ Bash: Read scroll handle, size-chang… · 0:02 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "Lane 6 · feat-x",
+   "runs": [
+    {
+     "text": "Lane 6 · feat-x",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working ────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ────────────────────────────────────────────────╮",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.41 Beads detail panel copies the old d…    0:09 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.41 Beads detail panel copies the old d…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:09",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                                           ▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                   ▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Show bead, recent commits, mod fil… · 0:06 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  └ Bash: Show bead, recent commits, mod fil… · 0:06 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     model   claude-opus-5-5                              │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    model   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "claude-opus-5-5                             ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     tokens  5.2k + 88k cached                            │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    tokens  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "5.2k + 88k cached                           ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     tools   3  ✗1                                        │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    tools   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "3  ✗1                                       ",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     cache   warm                                         │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    cache   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "warm                                        ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     started 0:09 ago                                     │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    started ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "0:09 ago                                    ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     report  140 words · long                             │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    report  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "140 words · long                            ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│     last    Read: a.js  ✗                       0:20 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "    last    ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "Read: a.js  ✗                       0:20 ago",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│             Bash: Show bead, recent commits, …  0:10 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "            ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "Bash: Show bead, recent commits, …  0:10 ago",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "* model set by mod: click the row for why",
+   "runs": [
+    {
+     "text": "* model set by mod: click the row for why",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "✉ yellow: sent to main, not to its parent",
+   "runs": [
+    {
+     "text": "✉ yellow: sent to main, not to its parent",
+     "color": "#f2d27a"
+    }
+   ]
+  },
+  {
+   "text": "hide done  clear done  diagram",
+   "runs": [
+    {
+     "text": "hide done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "clear done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "diagram",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "motion off  handoff  esc close",
+   "runs": [
+    {
+     "text": "motion off",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "handoff",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  esc close",
+     "color": "#9d97b8"
+    }
+   ]
+  }
+ ],
+ "narrow": [
+  {
+   "text": "4 working · 1 idle · 1 failed · 1 done",
+   "runs": [
+    {
+     "text": "4 working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 1 idle",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " · 1 failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " · 1 done",
+     "color": "#8bd6a8"
+    }
+   ]
+  },
+  {
+   "text": "○ main   opus 5.5             9:44",
+   "runs": [
+    {
+     "text": "○",
+     "color": "#9d97b8",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "main",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   opus 5.5          ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   9:44",
+     "color": "#9d97b8",
+     "inverse": true
+    }
+   ]
+  },
+  {
+   "text": "  └ idle · cache 60m left",
+   "runs": [
+    {
+     "text": "  └ idle · cache 60m left",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "runs": [
+    {
+     "text": " ",
+     "color": null
+    }
+   ]
+  },
+  {
+   "text": "Lane 8",
+   "runs": [
+    {
+     "text": "Lane 8",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╭─ idle ─────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "idle",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ─────────────────────────╮",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│ ○ wait for the owner      1:10 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "○",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "wait for the owner",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "   ",
+     "color": null
+    },
+    {
+     "text": "   1:10",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5      ▆            │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "▆           ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   └ idle · cache 1m left       │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  └ idle · cache 1m left      ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╰────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰────────────────────────────────╯",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "Lane 7",
+   "runs": [
+    {
+     "text": "Lane 7",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╭─ done ─────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "done",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ─────────────────────────╮",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│ ✓ review the diff         0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✓",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "review the diff",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "      ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5         ▆▆▆       │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   ▆▆▆      ",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╰────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰────────────────────────────────╯",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╭─ failed ───────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────╮",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│ ✗ fix the flaky test     error │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✗",
+     "color": "#ff8f9b",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "fix the flaky test",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "   ",
+     "color": null
+    },
+    {
+     "text": "  error",
+     "color": "#ff8f9b",
+     "inverse": true
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5             ▆▆    │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "       ▆▆   ",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "╰────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰────────────────────────────────╯",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "Lane 5",
+   "runs": [
+    {
+     "text": "Lane 5",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working · 2 agents inside ────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 2 agents inside",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ────╮",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.40 Beads gra…    0:31 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.40 Beads gra…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:31",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                ▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "        ▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Read the… · 0:05 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ Bash: Read the… · 0:05 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│                                │",
+   "runs": [
+    {
+     "text": "│                                │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   ├ ⠋ Lane 5: QuickJS…    0:17 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  ├ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055",
+     "inverse": true,
+     "bold": true
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "Lane 5: QuickJS…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:17",
+     "color": "#ffb055",
+     "inverse": true
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   haiku 5.5*            ▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "          ▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   └ Bash: Find… · 0:00 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   └ Bash: Find… · 0:00 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ ⠋ ✉ Lane 5: gpui-…    0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "✉ ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "Lane 5: gpui-…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       haiku 5.5*            ▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "          ▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       └ Bash: Read… · 0:02 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      └ Bash: Read… · 0:02 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╰────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰────────────────────────────────╯",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "Lane 6 · feat-x",
+   "runs": [
+    {
+     "text": "Lane 6 · feat-x",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working ──────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ──────────────────────╮",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.41 Beads det…    0:09 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.41 Beads det…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:09",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                   ▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "           ▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Show bea… · 0:06 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  └ Bash: Show bea… · 0:06 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╰────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰────────────────────────────────╯",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "* model set by mod: click the row for why",
+   "runs": [
+    {
+     "text": "* model set by mod: click the row for why",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "✉ yellow: sent to main, not to its parent",
+   "runs": [
+    {
+     "text": "✉ yellow: sent to main, not to its parent",
+     "color": "#f2d27a"
+    }
+   ]
+  },
+  {
+   "text": "hide done  clear done  diagram",
+   "runs": [
+    {
+     "text": "hide done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "clear done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "diagram",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "motion off  handoff  esc close",
+   "runs": [
+    {
+     "text": "motion off",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "handoff",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  esc close",
+     "color": "#9d97b8"
+    }
+   ]
+  }
+ ],
+ "hide-done-still": [
+  {
+   "text": "4 working · 1 idle · 1 failed · 1 done",
+   "runs": [
+    {
+     "text": "4 working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 1 idle",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " · 1 failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " · 1 done",
+     "color": "#8bd6a8"
+    }
+   ]
+  },
+  {
+   "text": "○ main   opus 5.5                                       9:44",
+   "runs": [
+    {
+     "text": "○",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "main",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   opus 5.5                                    ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   9:44",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "  └ idle · cache 60m left",
+   "runs": [
+    {
+     "text": "  └ idle · cache 60m left",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "    model   claude-opus-5-5",
+   "runs": [
+    {
+     "text": "    model   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "claude-opus-5-5",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "    tokens  —",
+   "runs": [
+    {
+     "text": "    tokens  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "—",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "    tools   0",
+   "runs": [
+    {
+     "text": "    tools   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "0",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "    cache   ▰▰▰▰▰ 60m left",
+   "runs": [
+    {
+     "text": "    cache   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "▰▰▰▰▰ 60m left",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "    started 11:40 ago",
+   "runs": [
+    {
+     "text": "    started ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "11:40 ago",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "runs": [
+    {
+     "text": " ",
+     "color": null
+    }
+   ]
+  },
+  {
+   "text": "Lane 8",
+   "runs": [
+    {
+     "text": "Lane 8",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╭─ idle ───────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "idle",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────────────────────────────────╮",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│ ○ wait for the owner                                1:10 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "○",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "wait for the owner",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "                             ",
+     "color": null
+    },
+    {
+     "text": "   1:10",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5      ▆                                      │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "▆                                     ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   └ idle · cache 1m left                                 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  └ idle · cache 1m left                                ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╭─ failed ─────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "failed",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ─────────────────────────────────────────────────╮",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│ ✗ fix the flaky test                               error │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✗",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "fix the flaky test",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": "                             ",
+     "color": null
+    },
+    {
+     "text": "  error",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5                            ▆▆▆▆▆▆▆          │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                      ▆▆▆▆▆▆▆         ",
+     "color": "#ff8f9b"
+    },
+    {
+     "text": " │",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "Lane 5",
+   "runs": [
+    {
+     "text": "Lane 5",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working · 2 agents inside ──────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 2 agents inside",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ──────────────────────────────╮",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│ ● ss-3in.40 Beads graph uses ELK exactly like t…    0:31 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "●",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.40 Beads graph uses ELK exactly like t…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:31",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                                    ▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                            ▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Read the old BeadsBoard Svelte com… · 0:05 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ Bash: Read the old BeadsBoard Svelte com… · 0:05 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     model   claude-opus-5-5                              │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    model   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "claude-opus-5-5                             ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     tokens  41k + 120k cached                            │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    tokens  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "41k + 120k cached                           ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     tools   4                                            │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    tools   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "4                                           ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     cache   warm                                         │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    cache   ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "warm                                        ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     started 0:31 ago                                     │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    started ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "0:31 ago                                    ",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│     last    Bash: Read the old BeadsBoard Sve…  0:08 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "    last    ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "Bash: Read the old BeadsBoard Sve…  0:08 ago",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│                                                          │",
+   "runs": [
+    {
+     "text": "│                                                          │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   ├ ● Lane 5: QuickJS timing method                 0:17 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  ├ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "●",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "Lane 5: QuickJS timing method",
+     "color": "#ffb055"
+    },
+    {
+     "text": "              ",
+     "color": null
+    },
+    {
+     "text": "   0:17",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   haiku 5.5*                                  ▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                ▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   └ Bash: Find timing harness commands a… · 0:00 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   └ Bash: Find timing harness commands a… · 0:00 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ ● ✉ Lane 5: gpui-kit bounds and zoom grep a…    0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "●",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "✉ ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "Lane 5: gpui-kit bounds and zoom grep a…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       haiku 5.5*                                    ▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                  ▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       └ Bash: Read scroll handle, size-chang… · 0:02 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      └ Bash: Read scroll handle, size-chang… · 0:02 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "Lane 6 · feat-x",
+   "runs": [
+    {
+     "text": "Lane 6 · feat-x",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working ────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ────────────────────────────────────────────────╮",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│ ● ss-3in.41 Beads detail panel copies the old d…    0:09 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "●",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.41 Beads detail panel copies the old d…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   0:09",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                                           ▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "                                   ▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Show bead, recent commits, mod fil… · 0:06 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  └ Bash: Show bead, recent commits, mod fil… · 0:06 ago",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "* model set by mod: click the row for why",
+   "runs": [
+    {
+     "text": "* model set by mod: click the row for why",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "✉ yellow: sent to main, not to its parent",
+   "runs": [
+    {
+     "text": "✉ yellow: sent to main, not to its parent",
+     "color": "#f2d27a"
+    }
+   ]
+  },
+  {
+   "text": "show done  clear done  diagram",
+   "runs": [
+    {
+     "text": "show done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "clear done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "diagram",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "motion on  handoff  esc close",
+   "runs": [
+    {
+     "text": "motion on",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "handoff",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  esc close",
+     "color": "#9d97b8"
+    }
+   ]
+  }
+ ],
+ "quiet-cleared": [
+  {
+   "text": "4 working · 1 idle · 1 done",
+   "runs": [
+    {
+     "text": "4 working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 1 idle",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " · 1 done",
+     "color": "#8bd6a8"
+    }
+   ]
+  },
+  {
+   "text": "○ main   opus 5.5                                       9:44",
+   "runs": [
+    {
+     "text": "○",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "main",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   opus 5.5                                    ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   9:44",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "  └ idle · cache 57m left",
+   "runs": [
+    {
+     "text": "  └ idle · cache 57m left",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "runs": [
+    {
+     "text": " ",
+     "color": null
+    }
+   ]
+  },
+  {
+   "text": "Lane 8",
+   "runs": [
+    {
+     "text": "Lane 8",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╭─ idle ───────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "idle",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────────────────────────────────╮",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│ ○ wait for the owner                                1:10 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "○",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "wait for the owner",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "                             ",
+     "color": null
+    },
+    {
+     "text": "   1:10",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5      ▆                                      │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "▆                                     ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "│   └ idle · cache cold                                    │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#ff79e0"
+    },
+    {
+     "text": "  └ idle · cache cold                                   ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#ff79e0"
+    }
+   ]
+  },
+  {
+   "text": "Lane 7",
+   "runs": [
+    {
+     "text": "Lane 7",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╭─ done ───────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "done",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ───────────────────────────────────────────────────╮",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│ ✓ review the diff                                   0:12 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "✓",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "review the diff",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": "                                ",
+     "color": null
+    },
+    {
+     "text": "   0:12",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "│   sonnet 5.5         ▆▆▆▆▆                               │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#5ce1e6"
+    },
+    {
+     "text": "  sonnet 5.5      ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "   ▆▆▆▆▆                              ",
+     "color": "#8bd6a8"
+    },
+    {
+     "text": " │",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#5ce1e6"
+    }
+   ]
+  },
+  {
+   "text": "Lane 5",
+   "runs": [
+    {
+     "text": "Lane 5",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working · 2 agents inside ──────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": " · 2 agents inside",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ──────────────────────────────╮",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.40 Beads graph uses ELK exactly like t…    3:51 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.40 Beads graph uses ELK exactly like t…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   3:51",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                  ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "          ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Read the old BeadsBoard Svelte com… · 3:25 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ Bash: Read the old BeadsBoard Svelte com… · 3:25 ago",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│                                                          │",
+   "runs": [
+    {
+     "text": "│                                                          │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   ├ ⠋ Lane 5: QuickJS timing method                 3:37 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  ├ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "Lane 5: QuickJS timing method",
+     "color": "#ffb055"
+    },
+    {
+     "text": "              ",
+     "color": null
+    },
+    {
+     "text": "   3:37",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   haiku 5.5*              ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "            ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   │   └ Bash: Find timing harness commands a… · 3:20 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  │   └ Bash: Find timing harness commands a… · 3:20 ago",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│   └ ⠋ ✉ Lane 5: gpui-kit bounds and zoom grep a…    3:32 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "  └ ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "✉ ",
+     "color": "#f2d27a"
+    },
+    {
+     "text": "Lane 5: gpui-kit bounds and zoom grep a…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   3:32",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       haiku 5.5*              ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      haiku 5.5*  ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "            ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "│       └ Bash: Read scroll handle, size-chang… · 3:22 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#f2f2f2"
+    },
+    {
+     "text": "      └ Bash: Read scroll handle, size-chang… · 3:22 ago",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#f2f2f2"
+    }
+   ]
+  },
+  {
+   "text": "Lane 6 · feat-x",
+   "runs": [
+    {
+     "text": "Lane 6 · feat-x",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╭─ working ────────────────────────────────────────────────╮",
+   "runs": [
+    {
+     "text": "╭─ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "working",
+     "color": "#ffb055"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": " ────────────────────────────────────────────────╮",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│ ⠋ ss-3in.41 Beads detail panel copies the old d…    3:29 │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "⠋",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "ss-3in.41 Beads detail panel copies the old d…",
+     "color": "#ffb055"
+    },
+    {
+     "text": " ",
+     "color": null
+    },
+    {
+     "text": "   3:29",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   opus 5.5                     ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆ │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  opus 5.5        ",
+     "color": "#9d97b8"
+    },
+    {
+     "text": "             ▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆▆",
+     "color": "#ffb055"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "│   └ Bash: Show bead, recent commits, mod fil… · 3:26 ago │",
+   "runs": [
+    {
+     "text": "│ ",
+     "color": "#c08cff"
+    },
+    {
+     "text": "  └ Bash: Show bead, recent commits, mod fil… · 3:26 ago",
+     "color": "#f2d27a"
+    },
+    {
+     "text": " │",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "╰──────────────────────────────────────────────────────────╯",
+   "runs": [
+    {
+     "text": "╰──────────────────────────────────────────────────────────╯",
+     "color": "#c08cff"
+    }
+   ]
+  },
+  {
+   "text": "* model set by mod: click the row for why",
+   "runs": [
+    {
+     "text": "* model set by mod: click the row for why",
+     "color": "#9d97b8"
+    }
+   ]
+  },
+  {
+   "text": "✉ yellow: sent to main, not to its parent",
+   "runs": [
+    {
+     "text": "✉ yellow: sent to main, not to its parent",
+     "color": "#f2d27a"
+    }
+   ]
+  },
+  {
+   "text": "└ yellow: no tool call or return for 3:00",
+   "runs": [
+    {
+     "text": "└ yellow: no tool call or return for 3:00",
+     "color": "#f2d27a"
+    }
+   ]
+  },
+  {
+   "text": "hide done  clear done  diagram",
+   "runs": [
+    {
+     "text": "hide done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "clear done",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "diagram",
+     "color": "#e6e1f2"
+    }
+   ]
+  },
+  {
+   "text": "motion off  handoff  esc close",
+   "runs": [
+    {
+     "text": "motion off",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  ",
+     "color": null
+    },
+    {
+     "text": "handoff",
+     "color": "#e6e1f2"
+    },
+    {
+     "text": "  esc close",
+     "color": "#9d97b8"
+    }
+   ]
+  }
+ ]
+}
